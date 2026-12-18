@@ -1,0 +1,49 @@
+python3 -B mass.py
+basis representatives 314 unordered bases 621674496
+
+python3 -B complete.py
+314 basis representatives covering 621674496 unordered bases
+141 marked completions b181a5f6cf2197bff30c021eda2a9beffdfb5e7bc769dc66fc79a26000373e34
+minimal 58
+disjoint pairs 19
+('remaining', (19, 19, 19, 19, 19, 35, 35, 35, 35, 35, 35, 35)) 1
+complement 63
+
+python3 -B small.py
+4 regular: 1 unordered bases, {'minimal': 1}
+8 regular: 288 unordered bases, {'minimal': 3, 'complement': 1}
+
+python3 -B damage.py
+missing rejected
+repeated rejected
+equivalent rejected
+even row rejected
+odd nonorthogonal rejected
+out of range rejected
+short rejected
+
+./singles < bases.txt | python3 -B cross.py
+314 basis representatives covering 621674496 unordered bases
+141 marked completions b181a5f6cf2197bff30c021eda2a9beffdfb5e7bc769dc66fc79a26000373e34
+minimal 58
+disjoint pairs 19
+('remaining', (19, 19, 19, 19, 19, 35, 35, 35, 35, 35, 35, 35)) 1
+complement 63
+Lists identical; singles, pairs, triples and both edge formulas verified.
+
+python3 -B controls.py
+Two-step transports on 314 signed lifts: OK
+clique product (6, 8) L [19, 19, 19, 19, 19, 35, 35, 35, 35, 35, 35, 35]
+clique product (6, 6, 2, 2) L [11, 11, 19, 19, 19, 19, 19, 19, 19, 19, 19, 19]
+clique product (12, 2) L [11, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91]
+clique product (4, 2) L [3, 3, 3, 3]
+Even-codegree switch rejected by both tests
+
+python3 -B cuts.py
+r, blocks, exterior, cuts, tight: 12 2 35 2 0
+r, blocks, exterior, cuts, tight: 12 2 11 2 2
+r, blocks, exterior, cuts, tight: 12 4 46 8 4
+r, blocks, exterior, cuts, tight: 12 4 54 8 0
+r, blocks, exterior, cuts, tight: 12 12 22 2048 2048
+r, blocks, exterior, cuts, tight: 12 12 22 2048 2048
+r, blocks, exterior, cuts, tight: 12 12 22 2048 2048
