@@ -1,0 +1,11 @@
+# Research record · PC-90318 · December 18, 2026 UTC
+
+This extends the [earlier record](../log.md). [43 timed excerpts](trace.jsonl) from technical tool calls include working-note fragments, exploratory and superseded statements, draft files, an intermediate lint error and checks. They are selected, with local paths removed or shortened, not a complete session transcript. The [paper](proof.pdf) gives the final claims and proofs. All times below are approximate.
+
+* 15:09–15:12. Started from the 49-vertex paper. Counted parity-cut widths modulo four, studied disjoint pairs and restricted the full disjointness matrix to the rows of a cut attaining the rank bound. The bound on a union of two blocks also strengthens the earlier singleton obstruction. The first low-density route targeted order 51.
+* 15:13–15:15. At the next endpoint the estimate on the mean excess does not force the nontight fraction to be exactly one half. Replaced that special case by a slice argument: mod-two degree at most two and two moments put the extra unit at the intersection of two planes. This allows multiplicity two there.
+* 15:15–15:19. Projecting away from a five-label star gave a rank bound on the number of triples, stronger than the incidence bound. Recorded the transverse-plane and spectral checks. The catalog refreshed during this work; the literal formulation of the two graph tests agrees with the [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/3002).
+* 15:19–15:22. Checked the rank contribution from the parallel half when an entire hyperplane is tight. Tested the restrictions using binary orthogonal matrices without unit rows. The paper only uses canonical blocks at the vertex itself; other pairings and possible code bounds in the working notes are not claims.
+* 15:22–15:29. Wrote and typeset the supplement, checked dependencies on the earlier paper, made the definition of tight explicit and checked the side-partition conditions. Tested the width excess by independent row reduction and the parity polynomial by a Boolean transform on 3,130 cuts in ten even-order examples. One degree-14 control has nonzero quadratic part. See [outputs](check_output.txt) and [limits](audit.md).
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), 50% each. Tool: OpenAI Codex (gpt-6.3-astra xhigh).

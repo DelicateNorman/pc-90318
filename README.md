@@ -1,4 +1,6 @@
-# PC-90318 · Degree at least 16 and order at least 49
+# PC-90318 · Degree at least 16 and order at least 53
+
+**Update:** The [14-page supplement](bounds/proof.pdf) strengthens the original 49-vertex bound to **53**, or **65** in degree 20. [Guide and checks](bounds/README.md). The first paper below supplies the degree bound, the structural reductions and the finite certificate.
 
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions (50% each): supervision and computing resources.
 

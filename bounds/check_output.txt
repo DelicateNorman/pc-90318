@@ -1,0 +1,25 @@
+nice -n 14 python3 -IB planes.py
+affine planes 140 single-point pairs 4480
+quadratic functions 2048 extra unit at 0 nonconstant spectrum {4: 6, 0: 9}
+triples with pairwise but no common line 420
+
+nice -n 14 python3 -IB orthogonal.py
+1 0 unordered no-unit bases; sum of two ranks {}
+2 0 unordered no-unit bases; sum of two ranks {}
+3 0 unordered no-unit bases; sum of two ranks {}
+4 1 unordered no-unit bases; sum of two ranks {2: 8, 4: 8}
+5 0 unordered no-unit bases; sum of two ranks {}
+6 16 unordered no-unit bases; sum of two ranks {4: 92, 6: 92}
+7 140 unordered no-unit bases; sum of two ranks {7: 280}
+
+nice -n 14 python3 -IB graphs.py
+12 2 35 deg -1 H histogram {6: 1}
+12 2 11 deg -1 H histogram {0: 1}
+12 4 46 deg -1 H histogram {0: 2, 6: 2}
+12 4 54 deg -1 H histogram {4: 4}
+12 6 57 deg -1 H histogram {0: 3, 4: 4, 6: 9}
+14 6 75 deg 2 H histogram {0: 3, 5: 3, 8: 7, 9: 3}
+16 6 101 deg -1 H histogram {0: 2, 6: 3, 10: 4, 12: 7}
+12 12 22 deg -1 H histogram {0: 1024}
+12 12 22 deg -1 H histogram {0: 1024}
+12 12 22 deg -1 H histogram {0: 1024}
